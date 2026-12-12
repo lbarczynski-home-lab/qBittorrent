@@ -1,6 +1,6 @@
 # qBittorrent
 
-> Version: `5.2.4-1` | Image: `ghcr.io/qbittorrent/docker-qbittorrent-nox:5.2.4-1` | Upstream: https://github.com/qbittorrent/qBittorrent
+> Version: `5.3.1-1` | Image: `ghcr.io/qbittorrent/docker-qbittorrent-nox:5.3.1-1` | Upstream: https://github.com/qbittorrent/qBittorrent
 
 Headless qBittorrent (`qbittorrent-nox`) BitTorrent download client for the homelab media stack on `media.vm.xbhl.intranet`, backed by shared QNAP NFSv4 storage.
 
